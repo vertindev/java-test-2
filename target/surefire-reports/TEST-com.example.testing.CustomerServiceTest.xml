@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.example.testing.CustomerServiceTest" time="0.126" tests="0" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="E:\java-testes-2\target\test-classes;E:\java-testes-2\target\classes;C:\Users\Volta Taylana\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\Volta Taylana\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\Volta Taylana\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Volta Taylana\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\Volta Taylana\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\Volta Taylana\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\Volta Taylana\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;C:\Users\Volta Taylana\.m2\repository\net\jqwik\jqwik\1.9.2\jqwik-1.9.2.jar;C:\Users\Volta Taylana\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Volta Taylana\.m2\repository\net\jqwik\jqwik-api\1.9.2\jqwik-api-1.9.2.jar;C:\Users\Volta Taylana\.m2\repository\net\jqwik\jqwik-web\1.9.2\jqwik-web-1.9.2.jar;C:\Users\Volta Taylana\.m2\repository\net\jqwik\jqwik-time\1.9.2\jqwik-time-1.9.2.jar;C:\Users\Volta Taylana\.m2\repository\net\jqwik\jqwik-engine\1.9.2\jqwik-engine-1.9.2.jar;C:\Users\Volta Taylana\.m2\repository\org\mockito\mockito-core\5.11.0\mockito-core-5.11.0.jar;C:\Users\Volta Taylana\.m2\repository\net\bytebuddy\byte-buddy\1.14.12\byte-buddy-1.14.12.jar;C:\Users\Volta Taylana\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.12\byte-buddy-agent-1.14.12.jar;C:\Users\Volta Taylana\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="America/Sao_Paulo"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="BR"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21\bin"/>
+    <property name="sun.java.command" value="C:\Users\Volta Taylana\AppData\Local\Temp\surefire1489202502905443448\surefirebooter-20251124200904309_3.jar C:\Users\Volta Taylana\AppData\Local\Temp\surefire1489202502905443448 2025-11-24T20-09-04_130-jvmRun1 surefire-20251124200904309_1tmp surefire_0-20251124200904309_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="E:\java-testes-2\target\test-classes;E:\java-testes-2\target\classes;C:\Users\Volta Taylana\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\Volta Taylana\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\Volta Taylana\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Volta Taylana\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\Volta Taylana\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\Volta Taylana\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\Volta Taylana\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;C:\Users\Volta Taylana\.m2\repository\net\jqwik\jqwik\1.9.2\jqwik-1.9.2.jar;C:\Users\Volta Taylana\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Volta Taylana\.m2\repository\net\jqwik\jqwik-api\1.9.2\jqwik-api-1.9.2.jar;C:\Users\Volta Taylana\.m2\repository\net\jqwik\jqwik-web\1.9.2\jqwik-web-1.9.2.jar;C:\Users\Volta Taylana\.m2\repository\net\jqwik\jqwik-time\1.9.2\jqwik-time-1.9.2.jar;C:\Users\Volta Taylana\.m2\repository\net\jqwik\jqwik-engine\1.9.2\jqwik-engine-1.9.2.jar;C:\Users\Volta Taylana\.m2\repository\org\mockito\mockito-core\5.11.0\mockito-core-5.11.0.jar;C:\Users\Volta Taylana\.m2\repository\net\bytebuddy\byte-buddy\1.14.12\byte-buddy-1.14.12.jar;C:\Users\Volta Taylana\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.12\byte-buddy-agent-1.14.12.jar;C:\Users\Volta Taylana\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Volta Taylana"/>
+    <property name="user.language" value="pt"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-07-15"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="E:\java-testes-2"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Volta Taylana\AppData\Local\Temp\surefire1489202502905443448\surefirebooter-20251124200904309_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.8+12-LTS-250"/>
+    <property name="user.name" value="Dono da Leticia"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\Volta Taylana\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\VOLTAT~1\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.8"/>
+    <property name="user.dir" value="E:\java-testes-2"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;E:\symfony-cli;E:\php8.0.21;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files\Java\jdk-21;C:\Program Files (x86)\Common Files\Intel\Shared Libraries\redist\intel64\compiler;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\dotnet\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\php;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\Program Files\Go\bin;c:\Users\Volta Taylana\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\Java\jdk-21\bin;E:\development\gradle-8.8\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\PostgreSQL\17\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\ProgramData\ComposerSetup\bin;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\miniconda\Library\bin;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Program Files\sf\client\bin;;C:\tools\php84;C:\Users\Volta Taylana\AppData\Local\Muse Hub\lib;C:\Users\Volta Taylana\AppData\Local\pnpm;C:\Users\Volta Taylana\scoop\shims;C:\Users\Volta Taylana\AppData\Local\Programs\Python\Python310\Scripts\;C:\Users\Volta Taylana\AppData\Local\Programs\Python\Python310\;C:\Users\Volta Taylana\AppData\Local\Programs\Python\Launcher\;C:\Users\Volta Taylana\.config\herd-lite\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Volta Taylana\AppData\Local\Microsoft\WindowsApps;C:\Users\Volta Taylana\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Volta Taylana\.dotnet\tools;C:\Users\Volta Taylana\AppData\Local\Programs\oh-my-posh\bin;C:\Users\vertDev\AppData\Local\Programs\oh-my-posh\bin;C:\Users\Volta Taylana\go\bin;E:\WebStorm 2024.1.5\bin;C:\Users\Volta Taylana\AppData\Local\Muse Hub\lib;C:\Program Files\PostgreSQL\17\bin;E:\PyCharm 2024.3.1\bin;C:\php;C:\apache\bin;C:\Users\Volta Taylana\AppData\Roaming\Composer\vendor\bin;C:\Users\Volta Taylana\AppData\Local\Muse Hub\lib;C:\Users\Volta Taylana\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Python 3.10;D:\PhpStorm 2024.3.3\bin;;E:\cursor\resources\app\bin;C:\stripe;C:\Users\Volta Taylana\AppData\Roaming\npm;C:\Users\Volta Taylana\.bun\bin;C:\miniconda\Library\bin;E:\Windsurf\bin;C:\Users\Volta Taylana\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Apache\apache-maven-3.9.11\bin;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.8+12-LTS-250"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+</testsuite>

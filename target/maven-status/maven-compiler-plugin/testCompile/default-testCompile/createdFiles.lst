@@ -1,0 +1,6 @@
+com\example\testing\MathFunctionsPropertiesTest.class
+com\example\testing\CustomerServiceTest$UpdateCustomerTests.class
+com\example\testing\CustomerServiceTest.class
+com\example\testing\CustomerServiceTest$RegisterCustomerTests.class
+com\example\testing\OrderServiceTest.class
+com\example\testing\CustomerServiceTest$DeleteCustomerTests.class
